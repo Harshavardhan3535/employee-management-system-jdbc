@@ -1,8 +1,8 @@
-# Employee Management System using JDBC
+# Employee Management System using JDBC & PostgreSQL
 
 ## Project Overview
 
-This project is a Java-based Employee Management System developed using JDBC and MySQL. It performs complete CRUD operations and follows a layered architecture consisting of Controller, DAO, Entity, and Database layers.
+This project is a Java-based Employee Management System developed using JDBC and PostgreSQL. The application performs complete CRUD (Create, Read, Update, Delete) operations while following a layered architecture consisting of Controller, DAO, Entity, and Database Connection layers.
 
 ## Features
 
@@ -16,7 +16,8 @@ This project is a Java-based Employee Management System developed using JDBC and
 
 - Java
 - JDBC
-- MySQL
+- PostgreSQL
+- Eclipse IDE
 - Prepared Statements
 - Stored Procedures
 
@@ -24,12 +25,12 @@ This project is a Java-based Employee Management System developed using JDBC and
 
 ```text
 User
-  ↓
+ ↓
 Controller Layer
-  ↓
+ ↓
 DAO Layer
-  ↓
-MySQL Database
+ ↓
+PostgreSQL Database
 ```
 
 ## Project Structure
@@ -37,21 +38,28 @@ MySQL Database
 ```text
 src
 ├── controller
+│   └── EmployeeController.java
+
 ├── dao
+│   └── EmployeeDAO.java
+
 ├── entity
+│   └── Employee.java
+
 └── util
+    └── DBConnection.java
 ```
 
-## Database Operations
+## CRUD Operations
 
 ### Create
-Insert new employee records.
+Insert new employee records into the database.
 
 ### Read
-Fetch employee details by ID or retrieve all employees.
+Retrieve employee details by ID or fetch all employee records.
 
 ### Update
-Modify employee information.
+Modify existing employee information.
 
 ### Delete
 Remove employee records from the database.
@@ -61,19 +69,26 @@ Remove employee records from the database.
 - JDBC Connectivity
 - Prepared Statements
 - Stored Procedures
-- Connection Management
+- PostgreSQL Integration
 - DAO Design Pattern
 - Layered Architecture
 
 ## Learning Outcomes
 
-This project helped in understanding:
+Through this project, I gained practical experience in:
 
-- Java Database Connectivity
-- SQL Query Execution
-- Secure Database Operations using Prepared Statements
-- Separation of Concerns using DAO Pattern
-- Database-driven Application Development
+- Java Database Connectivity (JDBC)
+- PostgreSQL Database Operations
+- Secure SQL Execution using Prepared Statements
+- Implementing Stored Procedures
+- DAO Design Pattern
+- Layered Application Development
+
+## Development Environment
+
+- IDE: Eclipse IDE
+- Database: PostgreSQL
+- Language: Java
 
 ## Author
 
